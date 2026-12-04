@@ -1,6 +1,6 @@
 # Content review: decision and handoff worksheet
 
-Use with the [worked example](README.md). The examples below are fictional and untested; they are not client results. This worksheet covers editorial clarity, not accessibility, legal, technical or SEO compliance.
+Use with the [worked example](README.md) and the [fictional prioritized inventory](fictional-content-inventory.md). The examples below are fictional and untested; they are not client results. This worksheet covers editorial clarity, not accessibility, legal, technical or SEO compliance.
 
 ## How to use
 
