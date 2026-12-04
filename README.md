@@ -2,6 +2,8 @@
 
 Illustrative only: the organization, pages, source material and decisions below are fictional. This is not a client engagement, a tested website, or evidence of outcomes. Scope: editorial clarity and consistency of the supplied text, not accessibility, legal, technical or SEO compliance.
 
+Continue with the [decision and handoff worksheet](decision-and-handoff-worksheet.md) for decision prompts and reusable approval and publication-check fields.
+
 ## Supplied batch
 
 - P01, Services: “Appointments are available Tuesday and Thursday. To book, email hello@example.org.”
