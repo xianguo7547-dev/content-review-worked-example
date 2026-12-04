@@ -1,0 +1,4 @@
+example_only,page_id,url_or_location,content_summary,proposed_disposition,reason,owner_question,decision_status,verification_needed
+FICTIONAL,P01,/services,Appointment availability,REVIEW,Schedule differs from P02,Do both pages describe the same service and which days are current?,UNCONFIRMED,Compare complete pages and obtain an authoritative schedule
+FICTIONAL,P02,/visit,Appointment availability,REVIEW,Schedule differs from P01,Is this a different service or an outdated schedule?,UNCONFIRMED,Compare complete pages and obtain an authoritative schedule
+FICTIONAL,P03,/about,Service start date,REVIEW,Service start and founding may be different events,What source verifies when this service began?,UNCONFIRMED,Obtain source for service start; do not substitute founding date
